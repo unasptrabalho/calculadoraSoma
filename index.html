@@ -1,14 +1,18 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Soma</title>
+    <script src="./main.js" defer></script>
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <h1>Calculadora Soma</h1>
+    <form>
+        <input type="number" id="numero-1" placeholder="Número 1" />
+        <input type="number" id="numero-2" placeholder="Número 2" />
+        <button onclick="somar(event)">Somar</button>
+    </form>
+    <p id="resultado"></p>
 </body>
 </html>
